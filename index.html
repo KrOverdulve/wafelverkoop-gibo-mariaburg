@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ultimate Snack Ordering</title>
+<style>
+  body {
+    background: repeating-linear-gradient(45deg, #FF00FF, #FF00FF 20px, #00FF00 20px, #00FF00 40px);
+    font-family: "Comic Sans MS", "Chalkboard SE", sans-serif;
+    color: #FFFF00;
+    text-shadow: 3px 3px #0000FF, -1px -1px #FF0000;
+    overflow-x: hidden;
+    margin: 0;
+    padding: 20px;
+  }
+  
+  .menu-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    position: relative;
+    z-index: 10;
+  }
+
+  .menu-item {
+    background-color: rgba(255, 0, 0, 0.85);
+    border: 8px dashed #00FFFF;
+    padding: 30px;
+    width: 80%;
+    max-width: 500px;
+    text-align: center;
+    box-shadow: 10px 10px 0px #FFFF00;
+  }
+
+  h1 {
+    font-size: 3em;
+    margin: 0 0 20px 0;
+    text-decoration: underline wavy #FF00FF;
+  }
+
+  button {
+    background: #00FFFF;
+    color: #FF00FF;
+    border: 5px solid #FFFF00;
+    font-size: 2em;
+    font-family: inherit;
+    font-weight: bold;
+    padding: 15px 30px;
+    cursor: pointer;
+    text-transform: uppercase;
+  }
+
+  button:hover {
+    background: #FFFF00;
+    color: #FF0000;
+    border-color: #FF00FF;
+  }
+
+  .kitten {
+    position: fixed;
+    width: 200px;
+    z-index: 20;
+    pointer-events: none;
+  }
+
+  .k1 { top: 5%; animation: runRight 4s infinite linear; }
+  .k2 { top: 40%; animation: runLeft 3.5s infinite linear; }
+  .k3 { top: 75%; animation: runRight 5s infinite linear; }
+
+  @keyframes runRight {
+    0% { left: -250px; transform: scaleX(1); }
+    100% { left: 110vw; transform: scaleX(1); }
+  }
+
+  @keyframes runLeft {
+    0% { left: 110vw; transform: scaleX(-1); }
+    100% { left: -250px; transform: scaleX(-1); }
+  }
+</style>
+</head>
+<body>
+
+<img src="https://cataas.com/cat/gif" class="kitten k1" alt="Running kitten">
+<img src="https://cataas.com/cat/gif" class="kitten k2" alt="Running kitten">
+<img src="https://cataas.com/cat/gif" class="kitten k3" alt="Running kitten">
+
+<div class="menu-container">
+  <div class="menu-item">
+    <h1>🧇 Wafels</h1>
+    <button>Order Now!!!</button>
+  </div>
+
+  <div class="menu-item">
+    <h1>🍫 Truffles</h1>
+    <button>Gimme!!!</button>
+  </div>
+
+  <div class="menu-item">
+    <h1>🍪 Vanille koekjes</h1>
+    <button>Buy Buy Buy!!!</button>
+  </div>
+</div>
+
+</body>
+</html>
